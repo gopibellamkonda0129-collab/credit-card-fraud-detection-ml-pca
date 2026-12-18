@@ -15,8 +15,17 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Large/local data (do not commit raw large datasets)
-archive (21)/
-# Temp
-~$*
+# Local/original materials (kept locally, not published)
+archive*/
+*.zip
+*.7z
+*.docx
 *.tmp
+~$*
+Pavan bro.txt
+notes.docx
+https.docx
+creditcard_2023.csv
+
+# Local meta
+.portfolio_meta.json

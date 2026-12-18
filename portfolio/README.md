@@ -9,7 +9,7 @@ Can PCA-transformed transaction features and amount be used to detect fraudulent
 ## Dataset
 - `creditcard_2023.csv` (568,630 rows, 31 columns: `id`, `V1`-`V28`, `Amount`, `Class`)
 - **Large file (325MB):** kept locally; **do not commit raw CSV to Git**. Use `.gitignore` / download from source.
-- Also duplicated in `archive (21)/` and zip in original folder (preserved).
+- A local raw CSV copy was used for execution; raw/large data files are excluded from GitHub.
 - Source noted: Kaggle `nelgiriyewithana/credit-card-fraud-detection-dataset-2023`.
 - Note: this 2023 dataset is balanced (284,315 legit / 284,315 fraud), unlike the classic imbalanced PCA credit-card dataset.
 
@@ -33,7 +33,7 @@ pip install -r portfolio/requirements.txt
 cd portfolio/notebooks
 jupyter nbconvert --to notebook --execute fraud_detection.ipynb --output fraud_detection.executed.ipynb
 ```
-Requires `creditcard_2023.csv` in the project root (already present locally).
+Requires `creditcard_2023.csv` in the project root (local copy; not committed to GitHub). Download from the dataset source if needed.
 
 ## Limitations
 - Balanced/cleaned dataset; real fraud is highly imbalanced and adversarial.
@@ -41,5 +41,5 @@ Requires `creditcard_2023.csv` in the project root (already present locally).
 - No time-based split or cost-sensitive thresholding.
 
 ## Authorship / attribution
-- Original folder: `Babu`. Original proposal materials were present in the folder; portfolio code/documentation was prepared by Gopi Bellamkonda.
+- Original proposal/report materials were present locally; portfolio code/documentation was prepared by Gopi Bellamkonda.
 - Author: **Gopi Bellamkonda**. See `CONTRIBUTION_STATEMENT.md`.
