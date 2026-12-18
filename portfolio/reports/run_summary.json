@@ -1,0 +1,26 @@
+{
+  "rows": 568630,
+  "cols": 31,
+  "class_counts": {
+    "0": 284315,
+    "1": 284315
+  },
+  "results": [
+    {
+      "Model": "Baseline (most frequent)",
+      "Accuracy": 0.5,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "ROC_AUC": 0.5
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.9649772259641595,
+      "Precision": 0.977170185887024,
+      "Recall": 0.9522009039269824,
+      "F1": 0.9645239728162603,
+      "ROC_AUC": 0.9934995543387278
+    }
+  ]
+}
